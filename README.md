@@ -6,7 +6,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&customColorList=6,11,20&text=Tathagata%20Sen&fontSize=58&fontColor=ffffff&animation=fade&fontAlignY=38&desc=Backend%20•%20Distributed%20Systems%20•%20Applied%20AI&descAlignY=60"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3200&pause=1000&center=true&vCenter=true&width=900&color=00E5FF&lines=Backend+%26+Distributed+Systems;Distributed+%26+Systems+Engineer;LeetCode+Knight+%E2%80%A2+600%2B+Problems+Solved"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3200&pause=1000&center=true&vCenter=true&width=900&color=00E5FF&lines=Backend+%26+Engineer;Distributed+%26+Systems+Engineer;AI+%26+ML+Builder;LeetCode+Knight+%E2%80%A2+600%2B+Problems+Solved;Tennis+%26+Player"/>
 
 <br>
 
