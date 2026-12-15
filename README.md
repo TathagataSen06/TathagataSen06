@@ -4,36 +4,36 @@
 </picture>
 
 <p align="center">
-  <a href="https://tathagatasen.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://tathagatasen.vercel.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/tathagatasen05/">LinkedIn</a> &nbsp; · &nbsp;
   <a href="https://leetcode.com/u/tathagatasen/">LeetCode</a> &nbsp; · &nbsp;
   <a href="mailto:sen.tathagata5@gmail.com">Email</a>
 </p>
 
-I'm a final-year computer science student at **BIT Mesra**. During my internship at **BARC**, I built Python tools to find peaks in more than **40 million detector readings** across 64 channels. Processing the readings in parallel cut latency by **85%**.
+I'm a final-year CS student at **BIT Mesra**. At **BARC**, I built Python tools to find peaks in over **40 million** detector readings across 64 channels. Processing the data in parallel cut latency by **85%**.
 
-I'm looking for a **January–June 2027 internship** and **2027 new-grad roles** in backend engineering, infrastructure or machine learning.
+I'm looking for a **Jan–Jun 2027 internship** and **2027 new-grad roles** in backend engineering, infrastructure or ML.
 
 ## Selected work
 
 <img align="left" width="68" src="./assets/recall.svg" alt="">
 
-**[OpsRecall](https://github.com/TathagataSen06/opsrecall)** &nbsp; · &nbsp; Incident investigation<br>
+**[OpsRecall](https://github.com/TathagataSen06/opsrecall)** &nbsp; · &nbsp; AI memory<br>
 Which Python version was running at 10:15? A log arriving at 10:40 changes the answer from 3.12 to 3.10. OpsRecall lets you [replay both answers](https://github.com/TathagataSen06/opsrecall#ninety-second-walkthrough) and see the evidence for each.
 
 <img align="left" width="68" src="./assets/setu.svg" alt="">
 
-**[SanchaarSetu](https://github.com/TathagataSen06/SanchaarSetu)** &nbsp; · &nbsp; Registry synchronisation<br>
-A single address change can affect several government registries. SanchaarSetu suggests which fields match, flags uncertain pairs for review and uses Redis to catch duplicate updates.
+**[SanchaarSetu](https://github.com/TathagataSen06/SanchaarSetu)** &nbsp; · &nbsp; Registry sync<br>
+SanchaarSetu keeps records in sync when a business changes its address. It matches fields across registries, flags uncertain matches for review and uses Redis to catch duplicate updates.
 
 <img align="left" width="68" src="./assets/sentinels.svg" alt="">
 
-**[Sentinels](https://github.com/TathagataSen06/Sentinels)** &nbsp; · &nbsp; Network monitoring<br>
-Five decoy services share one Python event loop. In [local benchmarks](https://github.com/TathagataSen06/Sentinels#performance), it sustained about **1,000 connections per second**. A separate test held **3,000 connections** in roughly 216 MB.
+**[Sentinels](https://github.com/TathagataSen06/Sentinels)** &nbsp; · &nbsp; Honeypots<br>
+Five decoy services run on a single Python event loop. [Local benchmarks](https://github.com/TathagataSen06/Sentinels#performance) showed about **1,000 connections per second**. A separate test held **3,000 concurrent connections** in roughly 216 MB.
 
 <img align="left" width="68" src="./assets/graph.svg" alt="">
 
-**[GraphSentinel](https://github.com/TathagataSen06/graph-sentinel)** &nbsp; · &nbsp; Transaction graphs<br>
+**[GraphSentinel](https://github.com/TathagataSen06/graph-sentinel)** &nbsp; · &nbsp; Fund flows<br>
 I worked on graph analytics and database engineering for our team's fraud detection prototype. We used Neo4j to trace transfers through multiple accounts and spot money circling back to its source.
 
 <details>
@@ -69,10 +69,16 @@ I worked on graph analytics and database engineering for our team's fraud detect
 
 ## Competitive programming
 
-**[LeetCode Knight](https://leetcode.com/u/tathagatasen/)** &nbsp; · &nbsp; **1,876** peak rating &nbsp; · &nbsp; **694** problems solved &nbsp; · &nbsp; **22** contests
+<!-- LeetCode snapshot, 15 December 2026 -->
+
+<img align="left" width="68" src="./assets/knight.svg" alt="">
+
+**[LeetCode Knight](https://leetcode.com/u/tathagatasen/)** &nbsp; · &nbsp; **694** solved<br>
+349 easy · 316 medium · 29 hard<br>
+**1,876** peak rating · **22** contests · **76-day** best streak
 
 ---
 
-Outside of code, I play tennis. My anime picks are *One Piece* and *Attack on Titan*.
+I play tennis in my spare time. Always up for a *One Piece* or *Attack on Titan* debate.
 
-[sen.tathagata5@gmail.com](mailto:sen.tathagata5@gmail.com) &nbsp; · &nbsp; [Portfolio](https://tathagatasen.vercel.app/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/tathagatasen05/)
+[Get in touch](mailto:sen.tathagata5@gmail.com) &nbsp; · &nbsp; [Portfolio](https://tathagatasen.vercel.app/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/tathagatasen05/)

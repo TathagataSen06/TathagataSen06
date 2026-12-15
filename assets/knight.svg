@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+<title>LeetCode Knight</title>
+<defs>
+  <radialGradient id="field" cx=".65" cy="0" r="1"><stop stop-color="#805223"/><stop offset="1" stop-color="#1b1720"/></radialGradient>
+  <linearGradient id="gold" x1=".16" y1="0" x2=".96" y2="1"><stop stop-color="#fff5b8"/><stop offset=".46" stop-color="#ffc957"/><stop offset="1" stop-color="#f28620"/></linearGradient>
+  <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".65" fill="#fff4db" opacity=".32"/></pattern>
+</defs>
+<rect width="96" height="96" rx="17" fill="url(#field)"/>
+<rect width="96" height="96" rx="17" fill="url(#grid)"/>
+<g stroke-linejoin="round" stroke-linecap="round">
+  <path d="M38 19L36 10L45 16C63 16 77 27 78 50L72 45L74 58L68 53L68 68L56 49L58 30Z" fill="#ff983e"/>
+  <path d="M31 69Q30 62 39 56Q51 49 49 36L42 45L30 48L24 53L17 47L18 42L33 25L32 15L42 21Q61 19 64 41L66 69Z" fill="url(#gold)" stroke="#ffdb6f" stroke-width="2"/>
+  <path d="M36 31L42 29L39 34Z" stroke="#552819" fill="#552819" stroke-width="1.5"/>
+  <path d="M26 73H70L74 82H22Z" fill="url(#gold)"/>
+  <path d="M59 45C61 56 47 58 46 68M22 44L24 42" stroke="#7f3d16" stroke-width="2.5" fill="none"/>
+  <path d="M74 13V25M68 19H80" stroke="#fff6d5" stroke-width="2"/>
+</g>
+</svg>
