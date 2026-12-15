@@ -1,139 +1,78 @@
-<!-- ===================================================== -->
-<!--                    HERO SECTION                        -->
-<!-- ===================================================== -->
+<picture>
+  <source media="(max-width: 540px)" srcset="./assets/court-small.svg">
+  <img src="./assets/court.svg" width="100%" alt="Tathagata Sen · Backend, distributed systems and applied AI · Mumbai, India">
+</picture>
 
-<div align="center">
+<p align="center">
+  <a href="https://tathagatasen.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/tathagatasen05/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://leetcode.com/u/tathagatasen/">LeetCode</a> &nbsp; · &nbsp;
+  <a href="mailto:sen.tathagata5@gmail.com">Email</a>
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&customColorList=6,11,20&text=Tathagata%20Sen&fontSize=58&fontColor=ffffff&animation=fade&fontAlignY=38&desc=Backend%20•%20Distributed%20Systems%20•%20Applied%20AI&descAlignY=60"/>
+I'm a final-year computer science student at **BIT Mesra**. During my internship at **BARC**, I built Python tools to find peaks in more than **40 million detector readings** across 64 channels. Processing the readings in parallel cut latency by **85%**.
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3200&pause=1000&center=true&vCenter=true&width=900&color=00E5FF&lines=Backend+Engineer;Distributed+Systems+Engineer;AI+%26+ML+Builder;LeetCode+Knight+%E2%80%A2+600%2B+Problems+Solved;Tennis+Player"/>
+I'm looking for a **January–June 2027 internship** and **2027 new-grad roles** in backend engineering, infrastructure or machine learning.
 
-<br>
+## Selected work
 
-<a href="https://tathagatasen.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/tathagatasen05/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://leetcode.com/u/tathagatasen/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"></a>
-<a href="mailto:sen.tathagata5@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-<img src="https://komarev.com/ghpvc/?username=TathagataSen06&label=Profile%20Views&color=00e5ff&style=flat-square" alt="Profile Views">
+<img align="left" width="68" src="./assets/recall.svg" alt="">
 
-</div>
+**[OpsRecall](https://github.com/TathagataSen06/opsrecall)** &nbsp; · &nbsp; Incident investigation<br>
+Which Python version was running at 10:15? A log arriving at 10:40 changes the answer from 3.12 to 3.10. OpsRecall lets you [replay both answers](https://github.com/TathagataSen06/opsrecall#ninety-second-walkthrough) and see the evidence for each.
 
----
+<img align="left" width="68" src="./assets/setu.svg" alt="">
 
-## About
+**[SanchaarSetu](https://github.com/TathagataSen06/SanchaarSetu)** &nbsp; · &nbsp; Registry synchronisation<br>
+A single address change can affect several government registries. SanchaarSetu suggests which fields match, flags uncertain pairs for review and uses Redis to catch duplicate updates.
 
-**B.Tech CSE @ BIT Mesra (2027)** — I build backend systems that hold up under load, and I care about the parts most side projects skip: idempotency, retries, audit trails, and numbers you can reproduce.
+<img align="left" width="68" src="./assets/sentinels.svg" alt="">
 
-Competitive programming taught me the algorithms. Building event-driven services taught me everything the algorithms don't cover — delivery guarantees, backpressure, and what happens at 3 a.m. when a consumer falls behind.
+**[Sentinels](https://github.com/TathagataSen06/Sentinels)** &nbsp; · &nbsp; Network monitoring<br>
+Five decoy services share one Python event loop. In [local benchmarks](https://github.com/TathagataSen06/Sentinels#performance), it sustained about **1,000 connections per second**. A separate test held **3,000 connections** in roughly 216 MB.
 
-- 🔭 **Currently building** — agentic AI systems, semantic search pipelines, and event-driven architectures
-- 🧠 **Focus areas** — distributed systems, backend engineering, applied ML (RAG, vector search, graph analytics)
-- 🏆 **Competitive programming** — LeetCode Knight, peak rating **1876**, **500+** problems solved
-- 📫 **Reach me** — [LinkedIn](https://www.linkedin.com/in/tathagatasen05/) · [Email](mailto:sen.tathagata5@gmail.com) · [Portfolio](https://tathagatasen.vercel.app/)
-- 💬 **Open to** — SDE / backend / ML engineering internships and 2027 new-grad roles
+<img align="left" width="68" src="./assets/graph.svg" alt="">
 
----
+**[GraphSentinel](https://github.com/TathagataSen06/graph-sentinel)** &nbsp; · &nbsp; Transaction graphs<br>
+I worked on graph analytics and database engineering for our team's fraud detection prototype. We used Neo4j to trace transfers through multiple accounts and spot money circling back to its source.
 
-## 🚀 Featured Projects
+<details>
+<summary><strong>Two more projects</strong></summary>
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **[Sentinels](https://github.com/TathagataSen06/Sentinels)** | Async honeypot framework — five decoy services, structured JSON events, Prometheus metrics, per-source rate limiting. **Benchmarked, not estimated:** ~1,000 conn/s on one event loop, 3,000 concurrent connections in ~216 MB, with metric counters validated to zero drift across 10,963 connections. | `Python` `asyncio` `Prometheus` `Grafana` `Docker` |
-| **[SanchaarSetu](https://github.com/TathagataSen06/SanchaarSetu)** | Bidirectional interoperability layer between a government Single Window System and department systems. Kafka delivery with exponential backoff + DLQ, Redis idempotency keys, Debezium CDC, Temporal sagas, and a hash-chained tamper-evident audit log. Schema mapping is semantic — SentenceTransformers + pgvector, with a confidence threshold that routes low-certainty fields to human review. | `FastAPI` `Kafka` `Debezium` `Temporal` `Redis` `pgvector` |
-| **[Project Netra](https://github.com/TathagataSen06/et-ai)** | Public-safety intelligence platform: OpenCV counterfeit-currency screening, DBSCAN geospatial hotspots, statsmodels forecasting, and a scam-session classifier. Verdicts are calibrated with **split-conformal prediction** — a ≤1% false-accusation guarantee on genuine captures, measured at 12/12 fakes flagged and 0/12 genuine accused. 114 tests. | `FastAPI` `OpenCV` `scikit-learn` `React` `Neo4j` `Celery` |
-| **[GraphSentinel](https://github.com/TathagataSen06/graph-sentinel)** | Real-time fund-flow tracking and AML fraud detection on a temporal transaction graph — multi-hop layering, circular round-trips, and sub-threshold structuring, with SHAP explanations behind every flag. *Team project (iDEA 2.0, Union Bank PS3); my scope was graph analytics and database engineering.* | `Neo4j` `PyTorch Geometric` `Kafka` `Flink` `React` `D3.js` |
-| **[Agentic RFP Automation](https://github.com/TathagataSen06/RFP-Automated)** | Four-agent system (sales / technical / pricing / orchestrator) that turns an RFP PDF into a costed, sourced response. Parallel agent execution, cosine-similarity recall over past RFPs, and confidence-based escalation to a human reviewer. | `React` `Recharts` `PDF.js` `Multi-agent` |
+- **[Project Netra](https://github.com/TathagataSen06/et-ai)** uses OpenCV to screen synthetic currency images and DBSCAN to map clusters of simulated incidents.
+- **[RFP Automation](https://github.com/TathagataSen06/RFP-Automated)** reads a tender PDF, matches its specifications to paint products and drafts a priced proposal. Uncertain matches go to a reviewer.
 
-> Every project above runs on synthetic or public data — no proprietary or personal data is used anywhere.
+</details>
 
----
+## Tools I use
 
-## 🛠️ Tech Stack
+**Languages** &nbsp; Python · Java · TypeScript · JavaScript · SQL · C<br>
+**Backend** &nbsp; FastAPI · Node.js · Kafka · Redis · Temporal · Docker<br>
+**Data and ML** &nbsp; PostgreSQL · Neo4j · pgvector · PyTorch · scikit-learn · OpenCV
 
-**Languages**
+<details>
+<summary>More tools</summary>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+- **Messaging and infrastructure** &nbsp; Debezium · Celery · Kubernetes · Google Cloud
+- **Storage** &nbsp; MySQL · Firebase
+- **Machine learning** &nbsp; Sentence Transformers · TensorFlow · NumPy · SciPy · pandas
+- **Interfaces and monitoring** &nbsp; React · Flutter · Prometheus · Grafana
 
-**Backend & Distributed Systems**
+</details>
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Debezium](https://img.shields.io/badge/Debezium-2E7D32?style=flat-square)
-![Temporal](https://img.shields.io/badge/Temporal.io-000000?style=flat-square)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+## GitHub activity
 
-**Data & Storage**
+<picture>
+  <source media="(max-width: 540px)" srcset="./assets/activity-small.svg">
+  <img src="./assets/activity.svg" width="100%" alt="GitHub contributions by week, active days, current and longest streaks over the past year, and public code by language">
+</picture>
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+## Competitive programming
 
-**AI / ML**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Sentence_Transformers-FF9900?style=flat-square&logo=huggingface&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-
-**Frontend & Observability**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-
-**Core CS** — Data Structures & Algorithms · Operating Systems · DBMS · Computer Networks · OOP · System Design
+**[LeetCode Knight](https://leetcode.com/u/tathagatasen/)** &nbsp; · &nbsp; **1,876** peak rating &nbsp; · &nbsp; **694** problems solved &nbsp; · &nbsp; **22** contests
 
 ---
 
-## 🏆 Competitive Programming
+Outside of code, I play tennis. My anime picks are *One Piece* and *Attack on Titan*.
 
-<table>
-<tr>
-<td><b>LeetCode Knight</b></td>
-<td>Peak rating <b>1876</b></td>
-<td><b>500+</b> problems solved</td>
-</tr>
-</table>
-
-Strongest in graphs, dynamic programming, and greedy algorithms — the same toolkit that shows up again in
-graph traversal for AML detection and clustering for geospatial hotspots.
-
-<a href="https://leetcode.com/u/tathagatasen/"><img src="https://img.shields.io/badge/Solve_with_me_on_LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"></a>
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=TathagataSen06&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=tokyonight&v=1" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=TathagataSen06&layout=compact&theme=tokyonight&hide_border=true&v=4" alt="Top Languages" />
-  <br><br>
-  <a href="https://git.io/streak-stats"><img src="https://stats-one-tan.vercel.app?user=TathagataSen06" alt="GitHub Streak" /></a>
-</div>
-
----
-
-## 🌟 Interests
-
-Distributed Systems · Agentic AI · System Design · Cloud Infrastructure · Cybersecurity · Open Source
-
-<sub>⚡ Off-hours: One Piece and Attack on Titan, usually with a LeetCode tab open in the background.</sub>
-
-<div align="center">
-<br>
-<b>Building something that needs a backend that doesn't fall over? <a href="mailto:sen.tathagata5@gmail.com">Let's talk.</a></b>
-</div>
+[sen.tathagata5@gmail.com](mailto:sen.tathagata5@gmail.com) &nbsp; · &nbsp; [Portfolio](https://tathagatasen.vercel.app/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/tathagatasen05/)

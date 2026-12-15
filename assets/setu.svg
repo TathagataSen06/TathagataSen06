@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+<title>SanchaarSetu</title>
+<defs>
+<radialGradient id="field" cx=".7" cy="0" r="1.1"><stop stop-color="#154cbd"/><stop offset="1" stop-color="#0a1323"/></radialGradient>
+<linearGradient id="ink" x2=".3" y2="1"><stop stop-color="white"/><stop offset=".4" stop-color="#79b2ff"/><stop offset="1" stop-color="#154cbd"/></linearGradient>
+<pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".65" fill="#ecf8ff" opacity=".3"/></pattern>
+</defs>
+<rect width="96" height="96" rx="17" fill="url(#field)"/><rect width="96" height="96" rx="17" fill="url(#grid)"/>
+<g fill="none" stroke="#79b2ff" stroke-linejoin="round" stroke-linecap="round"><path d="M48 48l34 16-34 17-34-17Z" fill="#113179" stroke="url(#ink)" stroke-width="2.5"/><path d="M48 32l34 16-34 17-34-17Z" fill="#1554d5" stroke="url(#ink)" stroke-width="2.5"/><path d="M48 15l34 16-34 17-34-17Z" fill="#72b3ff" stroke="url(#ink)" stroke-width="2.5"/>
+     <path d="M34 32L48 25L62 32L48 39Z" stroke="#edf6ff" stroke-width="2.3"/>
+     <path d="M23 51L48 63L73 51" stroke="#d9ecff" stroke-width="1.7"/></g>
+</svg>
