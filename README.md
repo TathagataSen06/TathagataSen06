@@ -9,7 +9,25 @@ I'm Tathagata, a final-year CS student at **BIT Mesra**. I'm looking for a **six
 
 This summer at **BARC** in Mumbai, I wrote a Python desktop app to find peaks in detector data. We had over 40 million readings across 64 channels. Processing them in parallel cut latency by **85%**.
 
-### Projects
+<h3><img src="./assets/stops/projects.svg" width="158" alt="Projects"></h3>
+
+<p align="center">
+  <a href="https://github.com/TathagataSen06/Sentinels"><picture><source media="(max-width: 660px), (min-width: 768px) and (max-width: 1010px)" srcset="./assets/stops/sentinels-small.svg"><img width="49%" src="./assets/stops/sentinels.svg" alt="Sentinels · Five network decoys on a single Python event loop."></picture></a>
+  <a href="https://github.com/TathagataSen06/SanchaarSetu"><picture><source media="(max-width: 660px), (min-width: 768px) and (max-width: 1010px)" srcset="./assets/stops/setu-small.svg"><img width="49%" src="./assets/stops/setu.svg" alt="SanchaarSetu · Keeping government registries in sync."></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/TathagataSen06/graph-sentinel"><picture><source media="(max-width: 660px), (min-width: 768px) and (max-width: 1010px)" srcset="./assets/stops/graph-small.svg"><img width="49%" src="./assets/stops/graph.svg" alt="GraphSentinel · Tracing suspicious bank transfers. I worked on graph analytics and the database schema."></picture></a>
+  <a href="https://github.com/TathagataSen06/opsrecall"><picture><source media="(max-width: 660px), (min-width: 768px) and (max-width: 1010px)" srcset="./assets/stops/recall-small.svg"><img width="49%" src="./assets/stops/recall.svg" alt="OpsRecall · Reconstructing outages when logs arrive late."></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/TathagataSen06/et-ai"><picture><source media="(max-width: 660px), (min-width: 768px) and (max-width: 1010px)" srcset="./assets/stops/netra-small.svg"><img width="49%" src="./assets/stops/netra.svg" alt="Project Netra · Screening synthetic banknotes with OpenCV."></picture></a>
+  <a href="https://github.com/TathagataSen06/RFP-Automated"><picture><source media="(max-width: 660px), (min-width: 768px) and (max-width: 1010px)" srcset="./assets/stops/rfp-small.svg"><img width="49%" src="./assets/stops/rfp.svg" alt="RFP Automation · Matching tender requirements to products and drafting a quote."></picture></a>
+</p>
+
+<details>
+<summary>Project notes, benchmarks and source code</summary>
 
 **[Sentinels](https://github.com/TathagataSen06/Sentinels)** runs five network decoys on a single Python event loop. In a [local benchmark](https://github.com/TathagataSen06/Sentinels#performance), it held 3,000 connections open in about 216 MB of memory.
 
@@ -19,19 +37,15 @@ For **[GraphSentinel](https://github.com/TathagataSen06/graph-sentinel)**, our t
 
 **[OpsRecall](https://github.com/TathagataSen06/opsrecall)** reconstructs what was running during an outage, even when logs arrive late. In [this test](https://github.com/TathagataSen06/opsrecall/blob/main/tests/history.test.js), moving a rollback from 10:07 to 10:09 changes the answer for 10:08 and leaves 10:15 alone.
 
-<details>
-<summary>More projects and tools</summary>
-
 I also built [Project Netra](https://github.com/TathagataSen06/et-ai) to screen synthetic banknote images with OpenCV and [RFP Automation](https://github.com/TathagataSen06/RFP-Automated) to match tender requirements to products and draft a quote.
-
-- **Languages** &nbsp; Python, Java, TypeScript, JavaScript, SQL, C
-- **Backend** &nbsp; FastAPI, Node.js, Kafka, Redis, Temporal, Docker
-- **Databases** &nbsp; PostgreSQL, pgvector, Neo4j, MySQL
-- **Data and ML** &nbsp; NumPy, SciPy, pandas, PyTorch, scikit-learn, OpenCV
 
 </details>
 
-### On the side
+<h3><img src="./assets/stops/tools.svg" width="186" alt="Tech stack"></h3>
+
+<picture><source media="(max-width: 660px), (min-width: 768px) and (max-width: 1010px)" srcset="./assets/stops/stack-small.svg"><img width="100%" src="./assets/stops/stack.svg" alt="Languages — Python, Java, TypeScript, JavaScript, SQL, C. Backend — FastAPI, Node.js, Kafka, Redis, Temporal, Docker. Databases — PostgreSQL, pgvector, Neo4j, MySQL. Data and ML — NumPy, SciPy, pandas, PyTorch, scikit-learn, OpenCV."></picture>
+
+<h3><img src="./assets/stops/side.svg" width="184" alt="On the side"></h3>
 
 I've solved **694 problems** on [LeetCode](https://leetcode.com/u/tathagatasen/), mostly in Java. My peak contest rating is **1,876** (Knight). Outside of coding, I play tennis and watch *One Piece* and *Attack on Titan*.
 
