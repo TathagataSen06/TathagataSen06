@@ -95,71 +95,72 @@ def summarize(calendar, today):
     return days[0][0], days[-1][0], weekly, (sum(counts), sum(n > 0 for n in counts), current, best)
 
 
-def constellation(weeks):
-    """Altitude is proportional to the square root of contributions per week."""
-    width = 748 / (len(weeks) - 1)
-    amplitude = 92 / max(1, max(weeks))**.5
-    coords = [(round(170 + i * width, 2), round(120 - amplitude * n**.5, 2))
-              for i, n in enumerate(weeks)]
-    path = 'M' + 'L'.join(f'{x} {y}' for x, y in coords)
-    parts = [f'<path d="{path}" fill="none" stroke="#fddb8d" stroke-width="2.2"/>']
-    for i, ((x, y), n) in enumerate(zip(coords, weeks), 1):
-        parts.append(f'<g transform="translate({x} {y})"><title>Week {i} · {n} '
-                     f'contribution{"s" if n != 1 else ""}</title>')
-        if n:
-            parts.append('<circle r="5.5" fill="#ffb743" stroke="#623e38" stroke-width="1.6"/>'
-                         '<path d="M0 -8L2 -2L7 0L2 2L0 8L-2 2L-7 0L-2 -2Z" fill="#fff9cb"/>')
-        else:
-            parts.append('<circle r="3.1" stroke="#a3d9ff" stroke-width="1.8" fill="#172b58"/>')
-        parts.append('</g>')
-    return ''.join(parts)
-
-
 def render(summary, languages, small=False):
+    """A print-style scoreboard and a shared linear scale for every week."""
     start, end, weeks, (total, active, streak, longest) = summary
-    if any(v < 0 for v in languages.values()) or sum(languages.values()) <= 0:
+    if not languages or any(n < 0 for n in languages.values()) or sum(languages.values()) <= 0:
         raise ValueError("Missing language data")
-    ordered = Counter({k:v for k,v in languages.items() if k!="Other" and v}).most_common(4)
-    rest = sum(languages.values()) - sum(n for _, n in ordered)
-    if rest:
-        ordered.append(("Other", rest))
-    ratios = []
-    for name, size in ordered:
-        percent = round(100*size/sum(languages.values()))
-        ratios.append(f"{name} {percent or '<1'}%")
+    if not weeks or sum(weeks) != total:
+        raise ValueError("Incomplete activity chart")
     period = f"{start:%d %b %Y} – {end:%d %b %Y}"
     detail = f"{total:,} contributions on {active:,} days"
-    records = f"{streak}-day streak   /   {longest}-day best"
-    height = 493 if small else 395
-    night = (ASSETS / "sea" / "night.svg").read_text(encoding="utf-8")
-    ET.fromstring(night)
-    drawing = night.split('</title>', 1)[1].rsplit('</svg>', 1)[0]
-    parts = [f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
-             f'viewBox="0 0 1200 {height}" width="2400" height="{height*2}" role="img" '
-             'aria-labelledby="title desc" stroke-linecap="round" stroke-linejoin="round">',
+    stats = [(f"{total:,}", "CONTRIBUTIONS"), (str(active), "ACTIVE DAYS"),
+             (str(streak), "DAY STREAK"), (str(longest), "DAY BEST")]
+    w, h = (640, 438) if small else (1200, 293)
+    ink, paper, red = "#181411", "#ffebcb", "#e62b16"
+    parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w*2}" height="{h*2}" '
+             f'viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc">',
              f'<title id="title">{detail} · {period}</title>',
-             f'<desc id="desc">{records}. Each point marks one week, oldest at left. '
-             'The higher a star, the busier the week. Hollow circles are inactive weeks. '
-             'Language percentages are by size in public, non-fork repositories.</desc>',
-             '<rect width="100%" height="100%" fill="#081c31"/>', drawing, constellation(weeks)]
+             f'<desc id="desc">{streak}-day streak, {longest}-day best. Each bar is a week, '
+             'oldest at left. Language shares are by bytes in public, non-fork repositories.</desc>',
+             f'<rect width="{w}" height="{h}" fill="{paper}"/>']
+    add = parts.append
 
-    def label(x, y, value, size, colour, anchor):
-        parts.append(f'<text x="{x}" y="{y}" font-family="Arial, Helvetica, sans-serif" '
-                     f'font-size="{size}" fill="#{colour}" text-anchor="{anchor}" '
-                     f'xml:space="preserve">{escape(value)}</text>')
+    def label(x, y, value, size, color, anchor="start", weight=700, italic=False):
+        style = "italic" if italic else "normal"
+        add(f'<text x="{x}" y="{y}" font-family="Arial,Helvetica,sans-serif" '
+            f'font-size="{size}" font-style="{style}" font-weight="{weight}" '
+            f'fill="{color}" text-anchor="{anchor}">{escape(value)}</text>')
 
+    # An irregular ink edge separates the date line from the figures.
+    add(f'<path d="M0 0H{w}V47L{w-112} 51L{w-65} 48L{w-380} 51L{w-365} 48L118 51L0 49Z" fill="{ink}"/>')
+    label(22, 34, "GITHUB", 29, paper, italic=True)
+    add(f'<path fill="{red}" d="M148 9h9l-13 28h-9zm14 0h6l-13 28h-6z"/>')
+    label(w-23, 33, period.upper(), 21 if small else 22, paper, "end", 600)
+    for i, (number, unit) in enumerate(stats):
+        x = (i % 2 * 320 + 160) if small else 150 + 300*i
+        y = 123 + (i//2 * 111 if small else 0)
+        label(x, y, number, 74, red if i == 0 else ink, "middle", 900, True)
+        label(x, y+30, unit, 21 if small else 19, ink, "middle", 700)
+        if (i % 2 == 0 if small else i < 3):
+            edge = x + (160 if small else 150)
+            add(f'<path d="M{edge+11} {y-58}l-18 91 14-89Z" fill="{ink}"/>')
+
+    baseline = 367 if small else 242
+    amplitude = 78 if small else 65
+    step = (w-52) / len(weeks)
+    peak = max(weeks) or 1
+    for i, n in enumerate(weeks):
+        x = round(22 + step*i, 2)
+        height = round(n*amplitude/peak, 2)
+        color = red if n == peak else ink
+        add(f'<g><title>Week {i+1} · {n} contribution{"s" if n != 1 else ""}</title>')
+        if n:
+            add(f'<path fill="{color}" d="M{x} {baseline}l{height*.1:.2f} -{height}h{step*.75:.2f}'
+                f'l-{height*.1:.2f} {height}Z"/>')
+        else:
+            add(f'<path d="M{x} {baseline}h{step*.75:.2f}" stroke="#bda98b" stroke-width="2"/>')
+        add('</g>')
+    add(f'<path d="M20 {baseline+5}H{w-22}" stroke="{ink}" stroke-width="1.7"/>')
+    shares = [f"{k} {round(100*n/sum(languages.values()))}%" for k, n in languages.most_common()
+              if k != "Other" and n > 0]
     if small:
-        label(600, 362, detail, 58, "fff2c3", "middle")
-        label(600, 441, records, 51, "a5e6ee", "middle")
+        label(320, 414, "   ·   ".join(shares[:3]), 23, ink, "middle", 600)
     else:
-        label(32, 325, detail, 27, "fff2c3", "start")
-        label(1168, 325, records, 27, "fff2c3", "end")
-        label(32, 367, period, 22, "a5e6ee", "start")
-        legend = "   ·   ".join(ratios)
-        if len(legend) > 83:
-            legend = "   ·   ".join(ratios[:3])
-        label(1168, 367, legend, 21, "a5e6ee", "end")
-    parts.append('</svg>\n')
+        label(22, 277, "WEEKLY CONTRIBUTIONS", 18, ink, weight=700, italic=True)
+        legend = "   ·   ".join(shares[:4])
+        label(w-22, 277, legend if len(legend) < 77 else "   ·   ".join(shares[:3]), 20, ink, "end", 600)
+    add("</svg>\n")
     svg = "\n".join(parts)
     ET.fromstring(svg)
     return svg
@@ -176,4 +177,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
