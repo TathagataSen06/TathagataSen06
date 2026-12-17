@@ -96,7 +96,7 @@ def summarize(calendar, today):
 
 
 def render(summary, languages, small=False):
-    """A print-style scoreboard and a shared linear scale for every week."""
+    """A pixel scoreboard and a shared linear scale for every week."""
     start, end, weeks, (total, active, streak, longest) = summary
     if not languages or any(n < 0 for n in languages.values()) or sum(languages.values()) <= 0:
         raise ValueError("Missing language data")
@@ -107,7 +107,7 @@ def render(summary, languages, small=False):
     stats = [(f"{total:,}", "CONTRIBUTIONS"), (str(active), "ACTIVE DAYS"),
              (str(streak), "DAY STREAK"), (str(longest), "DAY BEST")]
     w, h = (640, 438) if small else (1200, 293)
-    ink, paper, red = "#181411", "#ffebcb", "#e62b16"
+    ink, paper, red = "#16121a", "#fff0c6", "#da321e"
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w*2}" height="{h*2}" '
              f'viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc">',
              f'<title id="title">{detail} · {period}</title>',
@@ -122,19 +122,48 @@ def render(summary, languages, small=False):
             f'font-size="{size}" font-style="{style}" font-weight="{weight}" '
             f'fill="{color}" text-anchor="{anchor}">{escape(value)}</text>')
 
-    # An irregular ink edge separates the date line from the figures.
-    add(f'<path d="M0 0H{w}V47L{w-112} 51L{w-65} 48L{w-380} 51L{w-365} 48L118 51L0 49Z" fill="{ink}"/>')
-    label(22, 34, "GITHUB", 29, paper, italic=True)
-    add(f'<path fill="{red}" d="M148 9h9l-13 28h-9zm14 0h6l-13 28h-6z"/>')
+    # One bit per column, top row first. Draw runs rather than relying on web fonts.
+    digits = {
+        "0": (14, 17, 19, 21, 25, 17, 14), "1": (4, 12, 20, 4, 4, 4, 31),
+        "2": (14, 17, 1, 2, 4, 8, 31), "3": (30, 1, 1, 14, 1, 1, 30),
+        "4": (2, 6, 10, 18, 31, 2, 2), "5": (31, 16, 16, 30, 1, 1, 30),
+        "6": (14, 16, 16, 30, 17, 17, 14), "7": (31, 1, 2, 4, 8, 8, 8),
+        "8": (14, 17, 17, 14, 17, 17, 14), "9": (14, 17, 17, 15, 1, 1, 14),
+        ",": (0, 0, 0, 0, 0, 3, 3, 2),
+    }
+
+    def score(x, y, number, color):
+        span = sum(3 if c == "," else 6 for c in number) - 1
+        size = min(8, 264 // span)
+        left = x - (size * span) // 2
+        runs = []
+        for char in number:
+            width = 2 if char == "," else 5
+            for row, mask in enumerate(digits[char]):
+                bits = f"{mask:0{width}b}"
+                start_col = 0
+                while "1" in bits[start_col:]:
+                    start_col = bits.index("1", start_col)
+                    stop = (bits + "0").index("0", start_col)
+                    length = size * (stop-start_col) + 1
+                    runs.append(f"M{left+start_col*size} {y+(row-7)*size}h{length}v{size}h-{length}Z")
+                    start_col = stop
+            left += (width + 1)*size
+        add(f'<path fill="{color}" d="{"".join(runs)}"/>')
+
+    add(f'<rect width="{w}" height="49" fill="{ink}"/>')
+    for j, tint in enumerate(("#ef3626", "#ff9542", "#ffc059")):
+        add(f'<path fill="{tint}" d="M{21+j*14} 17h9v15h-9Z"/>')
+    label(74, 34, "GITHUB", 27, paper)
     label(w-23, 33, period.upper(), 21 if small else 22, paper, "end", 600)
     for i, (number, unit) in enumerate(stats):
         x = (i % 2 * 320 + 160) if small else 150 + 300*i
         y = 123 + (i//2 * 111 if small else 0)
-        label(x, y, number, 74, red if i == 0 else ink, "middle", 900, True)
+        score(x, y, number, red if i == 0 else ink)
         label(x, y+30, unit, 21 if small else 19, ink, "middle", 700)
         if (i % 2 == 0 if small else i < 3):
             edge = x + (160 if small else 150)
-            add(f'<path d="M{edge+11} {y-58}l-18 91 14-89Z" fill="{ink}"/>')
+            add(f'<path d="M{edge} {y-54}v80" stroke="#e8b273" stroke-width="3" stroke-dasharray="4 5"/>')
 
     baseline = 367 if small else 242
     amplitude = 78 if small else 65
@@ -146,8 +175,10 @@ def render(summary, languages, small=False):
         color = red if n == peak else ink
         add(f'<g><title>Week {i+1} · {n} contribution{"s" if n != 1 else ""}</title>')
         if n:
-            add(f'<path fill="{color}" d="M{x} {baseline}l{height*.1:.2f} -{height}h{step*.75:.2f}'
-                f'l-{height*.1:.2f} {height}Z"/>')
+            add(f'<rect x="{x}" y="{baseline-height:.2f}" width="{step*.75:.2f}" '
+                f'height="{height}" fill="{color}"/>')
+            for offset in range(9, int(height), 9):
+                add(f'<path d="M{x} {baseline-offset}h{step*.75:.2f}" stroke="{paper}" stroke-width="1"/>')
         else:
             add(f'<path d="M{x} {baseline}h{step*.75:.2f}" stroke="#bda98b" stroke-width="2"/>')
         add('</g>')
@@ -157,7 +188,7 @@ def render(summary, languages, small=False):
     if small:
         label(320, 414, "   ·   ".join(shares[:3]), 23, ink, "middle", 600)
     else:
-        label(22, 277, "WEEKLY CONTRIBUTIONS", 18, ink, weight=700, italic=True)
+        label(22, 277, "WEEKLY CONTRIBUTIONS", 18, ink, weight=700)
         legend = "   ·   ".join(shares[:4])
         label(w-22, 277, legend if len(legend) < 77 else "   ·   ".join(shares[:3]), 20, ink, "end", 600)
     add("</svg>\n")
