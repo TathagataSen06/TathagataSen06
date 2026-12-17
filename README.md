@@ -1,4 +1,3 @@
-<a name="cover"></a>
 <p align="center"><a href="https://tathagatasen.vercel.app/"><img width="100%" src="./assets/ink/luffy.webp" alt="Tathagata Sen with Monkey D. Luffy · Open my portfolio"></a><br><a href="https://tathagatasen.vercel.app/"><img src="./assets/ink/portfolio.svg" width="33%" alt="Portfolio"></a><a href="https://www.linkedin.com/in/tathagatasen05/"><img src="./assets/ink/linkedin.svg" width="34%" alt="LinkedIn"></a><a href="mailto:sen.tathagata5@gmail.com"><img src="./assets/ink/email.svg" width="33%" alt="Email"></a></p>
 
 I’m **Tathagata**, a final-year CS student at **BIT Mesra**. I’m looking for a six-month internship starting in **January 2027** and a graduate role in backend engineering or machine learning.
@@ -37,7 +36,7 @@ I’ve solved **694 problems** on [LeetCode](https://leetcode.com/u/tathagatasen
 
 <a href="./scripts/activity.py"><picture><source media="(max-width: 660px), (min-width: 768px) and (max-width: 1010px)" srcset="./assets/activity-small.svg"><img width="100%" src="./assets/activity.svg" alt="GitHub activity · Weekly contributions, active days, streaks and top languages. View the chart code."></picture></a>
 
-<a href="#cover"><img width="100%" src="./assets/ink/ending.webp" alt="To be continued · Gol D. Roger and Monkey D. Garp laughing · Back to the cover"></a>
+<a href="#start-of-content"><img width="100%" src="./assets/ink/ending.webp" alt="To be continued · Gol D. Roger and Monkey D. Garp laughing · Back to the cover"></a>
 
 <details>
 <summary><strong>After the credits</strong></summary>
