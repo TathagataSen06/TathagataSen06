@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="876" viewBox="0 0 640 438" role="img" aria-labelledby="title desc">
-<title id="title">604 contributions on 100 days · 14 Dec 2025 – 19 Dec 2026</title>
+<title id="title">604 contributions on 100 days · 21 Dec 2025 – 20 Dec 2026</title>
 <desc id="desc">0-day streak, 12-day best. Each bar is a week, oldest at left. Language shares are by bytes in public, non-fork repositories.</desc>
 <rect width="640" height="438" fill="#fff0c6"/>
 <rect width="640" height="49" fill="#16121a"/>
@@ -7,7 +7,7 @@
 <path fill="#ff9542" d="M35 17h9v15h-9Z"/>
 <path fill="#ffc059" d="M49 17h9v15h-9Z"/>
 <text x="74" y="34" font-family="Arial,Helvetica,sans-serif" font-size="27" font-style="normal" font-weight="700" fill="#fff0c6" text-anchor="start">GITHUB</text>
-<text x="617" y="33" font-family="Arial,Helvetica,sans-serif" font-size="21" font-style="normal" font-weight="600" fill="#fff0c6" text-anchor="end">14 DEC 2025 – 19 DEC 2026</text>
+<text x="617" y="33" font-family="Arial,Helvetica,sans-serif" font-size="21" font-style="normal" font-weight="600" fill="#fff0c6" text-anchor="end">21 DEC 2025 – 20 DEC 2026</text>
 <path fill="#da321e" d="M100 67h25v8h-25ZM92 75h9v8h-9ZM92 83h9v8h-9ZM92 91h33v8h-33ZM92 99h9v8h-9ZM124 99h9v8h-9ZM92 107h9v8h-9ZM124 107h9v8h-9ZM100 115h25v8h-25ZM148 67h25v8h-25ZM140 75h9v8h-9ZM172 75h9v8h-9ZM140 83h9v8h-9ZM164 83h17v8h-17ZM140 91h9v8h-9ZM156 91h9v8h-9ZM172 91h9v8h-9ZM140 99h17v8h-17ZM172 99h9v8h-9ZM140 107h9v8h-9ZM172 107h9v8h-9ZM148 115h25v8h-25ZM212 67h9v8h-9ZM204 75h17v8h-17ZM196 83h9v8h-9ZM212 83h9v8h-9ZM188 91h9v8h-9ZM212 91h9v8h-9ZM188 99h41v8h-41ZM212 107h9v8h-9ZM212 115h9v8h-9Z"/>
 <text x="160" y="153" font-family="Arial,Helvetica,sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#16121a" text-anchor="middle">CONTRIBUTIONS</text>
 <path d="M320 69v80" stroke="#e8b273" stroke-width="3" stroke-dasharray="4 5"/>
@@ -30,11 +30,11 @@
 <g><title>Week 4 · 0 contributions</title>
 <path d="M55.28 367h8.32" stroke="#bda98b" stroke-width="2"/>
 </g>
-<g><title>Week 5 · 0 contributions</title>
-<path d="M66.38 367h8.32" stroke="#bda98b" stroke-width="2"/>
+<g><title>Week 5 · 1 contribution</title>
+<rect x="66.38" y="366.07" width="8.32" height="0.93" fill="#16121a"/>
 </g>
-<g><title>Week 6 · 1 contribution</title>
-<rect x="77.47" y="366.07" width="8.32" height="0.93" fill="#16121a"/>
+<g><title>Week 6 · 0 contributions</title>
+<path d="M77.47 367h8.32" stroke="#bda98b" stroke-width="2"/>
 </g>
 <g><title>Week 7 · 0 contributions</title>
 <path d="M88.57 367h8.32" stroke="#bda98b" stroke-width="2"/>
@@ -48,11 +48,11 @@
 <g><title>Week 10 · 0 contributions</title>
 <path d="M121.85 367h8.32" stroke="#bda98b" stroke-width="2"/>
 </g>
-<g><title>Week 11 · 0 contributions</title>
-<path d="M132.94 367h8.32" stroke="#bda98b" stroke-width="2"/>
+<g><title>Week 11 · 8 contributions</title>
+<rect x="132.94" y="359.57" width="8.32" height="7.43" fill="#16121a"/>
 </g>
-<g><title>Week 12 · 8 contributions</title>
-<rect x="144.04" y="359.57" width="8.32" height="7.43" fill="#16121a"/>
+<g><title>Week 12 · 0 contributions</title>
+<path d="M144.04 367h8.32" stroke="#bda98b" stroke-width="2"/>
 </g>
 <g><title>Week 13 · 0 contributions</title>
 <path d="M155.13 367h8.32" stroke="#bda98b" stroke-width="2"/>
@@ -81,148 +81,148 @@
 <g><title>Week 21 · 0 contributions</title>
 <path d="M243.89 367h8.32" stroke="#bda98b" stroke-width="2"/>
 </g>
-<g><title>Week 22 · 0 contributions</title>
-<path d="M254.98 367h8.32" stroke="#bda98b" stroke-width="2"/>
+<g><title>Week 22 · 1 contribution</title>
+<rect x="254.98" y="366.07" width="8.32" height="0.93" fill="#16121a"/>
 </g>
-<g><title>Week 23 · 1 contribution</title>
-<rect x="266.08" y="366.07" width="8.32" height="0.93" fill="#16121a"/>
+<g><title>Week 23 · 2 contributions</title>
+<rect x="266.08" y="365.14" width="8.32" height="1.86" fill="#16121a"/>
 </g>
-<g><title>Week 24 · 2 contributions</title>
-<rect x="277.17" y="365.14" width="8.32" height="1.86" fill="#16121a"/>
+<g><title>Week 24 · 16 contributions</title>
+<rect x="277.17" y="352.14" width="8.32" height="14.86" fill="#16121a"/>
+<path d="M277.17 358h8.32" stroke="#fff0c6" stroke-width="1"/>
 </g>
-<g><title>Week 25 · 16 contributions</title>
-<rect x="288.26" y="352.14" width="8.32" height="14.86" fill="#16121a"/>
+<g><title>Week 25 · 29 contributions</title>
+<rect x="288.26" y="340.07" width="8.32" height="26.93" fill="#16121a"/>
 <path d="M288.26 358h8.32" stroke="#fff0c6" stroke-width="1"/>
+<path d="M288.26 349h8.32" stroke="#fff0c6" stroke-width="1"/>
 </g>
-<g><title>Week 26 · 29 contributions</title>
-<rect x="299.36" y="340.07" width="8.32" height="26.93" fill="#16121a"/>
+<g><title>Week 26 · 22 contributions</title>
+<rect x="299.36" y="346.57" width="8.32" height="20.43" fill="#16121a"/>
 <path d="M299.36 358h8.32" stroke="#fff0c6" stroke-width="1"/>
 <path d="M299.36 349h8.32" stroke="#fff0c6" stroke-width="1"/>
 </g>
-<g><title>Week 27 · 22 contributions</title>
-<rect x="310.45" y="346.57" width="8.32" height="20.43" fill="#16121a"/>
-<path d="M310.45 358h8.32" stroke="#fff0c6" stroke-width="1"/>
-<path d="M310.45 349h8.32" stroke="#fff0c6" stroke-width="1"/>
+<g><title>Week 27 · 1 contribution</title>
+<rect x="310.45" y="366.07" width="8.32" height="0.93" fill="#16121a"/>
 </g>
-<g><title>Week 28 · 1 contribution</title>
-<rect x="321.55" y="366.07" width="8.32" height="0.93" fill="#16121a"/>
+<g><title>Week 28 · 65 contributions</title>
+<rect x="321.55" y="306.64" width="8.32" height="60.36" fill="#16121a"/>
+<path d="M321.55 358h8.32" stroke="#fff0c6" stroke-width="1"/>
+<path d="M321.55 349h8.32" stroke="#fff0c6" stroke-width="1"/>
+<path d="M321.55 340h8.32" stroke="#fff0c6" stroke-width="1"/>
+<path d="M321.55 331h8.32" stroke="#fff0c6" stroke-width="1"/>
+<path d="M321.55 322h8.32" stroke="#fff0c6" stroke-width="1"/>
+<path d="M321.55 313h8.32" stroke="#fff0c6" stroke-width="1"/>
 </g>
-<g><title>Week 29 · 65 contributions</title>
-<rect x="332.64" y="306.64" width="8.32" height="60.36" fill="#16121a"/>
+<g><title>Week 29 · 84 contributions</title>
+<rect x="332.64" y="289.00" width="8.32" height="78.0" fill="#da321e"/>
 <path d="M332.64 358h8.32" stroke="#fff0c6" stroke-width="1"/>
 <path d="M332.64 349h8.32" stroke="#fff0c6" stroke-width="1"/>
 <path d="M332.64 340h8.32" stroke="#fff0c6" stroke-width="1"/>
 <path d="M332.64 331h8.32" stroke="#fff0c6" stroke-width="1"/>
 <path d="M332.64 322h8.32" stroke="#fff0c6" stroke-width="1"/>
 <path d="M332.64 313h8.32" stroke="#fff0c6" stroke-width="1"/>
+<path d="M332.64 304h8.32" stroke="#fff0c6" stroke-width="1"/>
+<path d="M332.64 295h8.32" stroke="#fff0c6" stroke-width="1"/>
 </g>
-<g><title>Week 30 · 84 contributions</title>
-<rect x="343.74" y="289.00" width="8.32" height="78.0" fill="#da321e"/>
+<g><title>Week 30 · 42 contributions</title>
+<rect x="343.74" y="328.00" width="8.32" height="39.0" fill="#16121a"/>
 <path d="M343.74 358h8.32" stroke="#fff0c6" stroke-width="1"/>
 <path d="M343.74 349h8.32" stroke="#fff0c6" stroke-width="1"/>
 <path d="M343.74 340h8.32" stroke="#fff0c6" stroke-width="1"/>
 <path d="M343.74 331h8.32" stroke="#fff0c6" stroke-width="1"/>
-<path d="M343.74 322h8.32" stroke="#fff0c6" stroke-width="1"/>
-<path d="M343.74 313h8.32" stroke="#fff0c6" stroke-width="1"/>
-<path d="M343.74 304h8.32" stroke="#fff0c6" stroke-width="1"/>
-<path d="M343.74 295h8.32" stroke="#fff0c6" stroke-width="1"/>
 </g>
-<g><title>Week 31 · 42 contributions</title>
-<rect x="354.83" y="328.00" width="8.32" height="39.0" fill="#16121a"/>
+<g><title>Week 31 · 43 contributions</title>
+<rect x="354.83" y="327.07" width="8.32" height="39.93" fill="#16121a"/>
 <path d="M354.83 358h8.32" stroke="#fff0c6" stroke-width="1"/>
 <path d="M354.83 349h8.32" stroke="#fff0c6" stroke-width="1"/>
 <path d="M354.83 340h8.32" stroke="#fff0c6" stroke-width="1"/>
 <path d="M354.83 331h8.32" stroke="#fff0c6" stroke-width="1"/>
 </g>
-<g><title>Week 32 · 43 contributions</title>
-<rect x="365.92" y="327.07" width="8.32" height="39.93" fill="#16121a"/>
-<path d="M365.92 358h8.32" stroke="#fff0c6" stroke-width="1"/>
-<path d="M365.92 349h8.32" stroke="#fff0c6" stroke-width="1"/>
-<path d="M365.92 340h8.32" stroke="#fff0c6" stroke-width="1"/>
-<path d="M365.92 331h8.32" stroke="#fff0c6" stroke-width="1"/>
+<g><title>Week 32 · 10 contributions</title>
+<rect x="365.92" y="357.71" width="8.32" height="9.29" fill="#16121a"/>
 </g>
-<g><title>Week 33 · 10 contributions</title>
-<rect x="377.02" y="357.71" width="8.32" height="9.29" fill="#16121a"/>
+<g><title>Week 33 · 19 contributions</title>
+<rect x="377.02" y="349.36" width="8.32" height="17.64" fill="#16121a"/>
+<path d="M377.02 358h8.32" stroke="#fff0c6" stroke-width="1"/>
 </g>
-<g><title>Week 34 · 19 contributions</title>
-<rect x="388.11" y="349.36" width="8.32" height="17.64" fill="#16121a"/>
+<g><title>Week 34 · 70 contributions</title>
+<rect x="388.11" y="302.00" width="8.32" height="65.0" fill="#16121a"/>
 <path d="M388.11 358h8.32" stroke="#fff0c6" stroke-width="1"/>
+<path d="M388.11 349h8.32" stroke="#fff0c6" stroke-width="1"/>
+<path d="M388.11 340h8.32" stroke="#fff0c6" stroke-width="1"/>
+<path d="M388.11 331h8.32" stroke="#fff0c6" stroke-width="1"/>
+<path d="M388.11 322h8.32" stroke="#fff0c6" stroke-width="1"/>
+<path d="M388.11 313h8.32" stroke="#fff0c6" stroke-width="1"/>
+<path d="M388.11 304h8.32" stroke="#fff0c6" stroke-width="1"/>
 </g>
-<g><title>Week 35 · 70 contributions</title>
-<rect x="399.21" y="302.00" width="8.32" height="65.0" fill="#16121a"/>
+<g><title>Week 35 · 15 contributions</title>
+<rect x="399.21" y="353.07" width="8.32" height="13.93" fill="#16121a"/>
 <path d="M399.21 358h8.32" stroke="#fff0c6" stroke-width="1"/>
-<path d="M399.21 349h8.32" stroke="#fff0c6" stroke-width="1"/>
-<path d="M399.21 340h8.32" stroke="#fff0c6" stroke-width="1"/>
-<path d="M399.21 331h8.32" stroke="#fff0c6" stroke-width="1"/>
-<path d="M399.21 322h8.32" stroke="#fff0c6" stroke-width="1"/>
-<path d="M399.21 313h8.32" stroke="#fff0c6" stroke-width="1"/>
-<path d="M399.21 304h8.32" stroke="#fff0c6" stroke-width="1"/>
 </g>
-<g><title>Week 36 · 15 contributions</title>
-<rect x="410.3" y="353.07" width="8.32" height="13.93" fill="#16121a"/>
+<g><title>Week 36 · 17 contributions</title>
+<rect x="410.3" y="351.21" width="8.32" height="15.79" fill="#16121a"/>
 <path d="M410.3 358h8.32" stroke="#fff0c6" stroke-width="1"/>
 </g>
-<g><title>Week 37 · 17 contributions</title>
-<rect x="421.4" y="351.21" width="8.32" height="15.79" fill="#16121a"/>
-<path d="M421.4 358h8.32" stroke="#fff0c6" stroke-width="1"/>
+<g><title>Week 37 · 8 contributions</title>
+<rect x="421.4" y="359.57" width="8.32" height="7.43" fill="#16121a"/>
 </g>
-<g><title>Week 38 · 8 contributions</title>
-<rect x="432.49" y="359.57" width="8.32" height="7.43" fill="#16121a"/>
+<g><title>Week 38 · 38 contributions</title>
+<rect x="432.49" y="331.71" width="8.32" height="35.29" fill="#16121a"/>
+<path d="M432.49 358h8.32" stroke="#fff0c6" stroke-width="1"/>
+<path d="M432.49 349h8.32" stroke="#fff0c6" stroke-width="1"/>
+<path d="M432.49 340h8.32" stroke="#fff0c6" stroke-width="1"/>
 </g>
-<g><title>Week 39 · 38 contributions</title>
-<rect x="443.58" y="331.71" width="8.32" height="35.29" fill="#16121a"/>
-<path d="M443.58 358h8.32" stroke="#fff0c6" stroke-width="1"/>
-<path d="M443.58 349h8.32" stroke="#fff0c6" stroke-width="1"/>
-<path d="M443.58 340h8.32" stroke="#fff0c6" stroke-width="1"/>
+<g><title>Week 39 · 8 contributions</title>
+<rect x="443.58" y="359.57" width="8.32" height="7.43" fill="#16121a"/>
 </g>
-<g><title>Week 40 · 8 contributions</title>
-<rect x="454.68" y="359.57" width="8.32" height="7.43" fill="#16121a"/>
+<g><title>Week 40 · 3 contributions</title>
+<rect x="454.68" y="364.21" width="8.32" height="2.79" fill="#16121a"/>
 </g>
-<g><title>Week 41 · 3 contributions</title>
-<rect x="465.77" y="364.21" width="8.32" height="2.79" fill="#16121a"/>
+<g><title>Week 41 · 0 contributions</title>
+<path d="M465.77 367h8.32" stroke="#bda98b" stroke-width="2"/>
 </g>
-<g><title>Week 42 · 0 contributions</title>
-<path d="M476.87 367h8.32" stroke="#bda98b" stroke-width="2"/>
+<g><title>Week 42 · 11 contributions</title>
+<rect x="476.87" y="356.79" width="8.32" height="10.21" fill="#16121a"/>
+<path d="M476.87 358h8.32" stroke="#fff0c6" stroke-width="1"/>
 </g>
-<g><title>Week 43 · 11 contributions</title>
-<rect x="487.96" y="356.79" width="8.32" height="10.21" fill="#16121a"/>
-<path d="M487.96 358h8.32" stroke="#fff0c6" stroke-width="1"/>
+<g><title>Week 43 · 0 contributions</title>
+<path d="M487.96 367h8.32" stroke="#bda98b" stroke-width="2"/>
 </g>
-<g><title>Week 44 · 0 contributions</title>
-<path d="M499.06 367h8.32" stroke="#bda98b" stroke-width="2"/>
+<g><title>Week 44 · 18 contributions</title>
+<rect x="499.06" y="350.29" width="8.32" height="16.71" fill="#16121a"/>
+<path d="M499.06 358h8.32" stroke="#fff0c6" stroke-width="1"/>
 </g>
-<g><title>Week 45 · 18 contributions</title>
-<rect x="510.15" y="350.29" width="8.32" height="16.71" fill="#16121a"/>
-<path d="M510.15 358h8.32" stroke="#fff0c6" stroke-width="1"/>
+<g><title>Week 45 · 0 contributions</title>
+<path d="M510.15 367h8.32" stroke="#bda98b" stroke-width="2"/>
 </g>
-<g><title>Week 46 · 0 contributions</title>
-<path d="M521.25 367h8.32" stroke="#bda98b" stroke-width="2"/>
+<g><title>Week 46 · 17 contributions</title>
+<rect x="521.25" y="351.21" width="8.32" height="15.79" fill="#16121a"/>
+<path d="M521.25 358h8.32" stroke="#fff0c6" stroke-width="1"/>
 </g>
-<g><title>Week 47 · 17 contributions</title>
-<rect x="532.34" y="351.21" width="8.32" height="15.79" fill="#16121a"/>
-<path d="M532.34 358h8.32" stroke="#fff0c6" stroke-width="1"/>
+<g><title>Week 47 · 5 contributions</title>
+<rect x="532.34" y="362.36" width="8.32" height="4.64" fill="#16121a"/>
 </g>
-<g><title>Week 48 · 5 contributions</title>
-<rect x="543.43" y="362.36" width="8.32" height="4.64" fill="#16121a"/>
+<g><title>Week 48 · 0 contributions</title>
+<path d="M543.43 367h8.32" stroke="#bda98b" stroke-width="2"/>
 </g>
 <g><title>Week 49 · 0 contributions</title>
 <path d="M554.53 367h8.32" stroke="#bda98b" stroke-width="2"/>
 </g>
-<g><title>Week 50 · 0 contributions</title>
-<path d="M565.62 367h8.32" stroke="#bda98b" stroke-width="2"/>
+<g><title>Week 50 · 32 contributions</title>
+<rect x="565.62" y="337.29" width="8.32" height="29.71" fill="#16121a"/>
+<path d="M565.62 358h8.32" stroke="#fff0c6" stroke-width="1"/>
+<path d="M565.62 349h8.32" stroke="#fff0c6" stroke-width="1"/>
+<path d="M565.62 340h8.32" stroke="#fff0c6" stroke-width="1"/>
 </g>
-<g><title>Week 51 · 32 contributions</title>
-<rect x="576.72" y="337.29" width="8.32" height="29.71" fill="#16121a"/>
-<path d="M576.72 358h8.32" stroke="#fff0c6" stroke-width="1"/>
-<path d="M576.72 349h8.32" stroke="#fff0c6" stroke-width="1"/>
-<path d="M576.72 340h8.32" stroke="#fff0c6" stroke-width="1"/>
+<g><title>Week 51 · 1 contribution</title>
+<rect x="576.72" y="366.07" width="8.32" height="0.93" fill="#16121a"/>
 </g>
-<g><title>Week 52 · 1 contribution</title>
-<rect x="587.81" y="366.07" width="8.32" height="0.93" fill="#16121a"/>
+<g><title>Week 52 · 18 contributions</title>
+<rect x="587.81" y="350.29" width="8.32" height="16.71" fill="#16121a"/>
+<path d="M587.81 358h8.32" stroke="#fff0c6" stroke-width="1"/>
 </g>
-<g><title>Week 53 · 18 contributions</title>
-<rect x="598.91" y="350.29" width="8.32" height="16.71" fill="#16121a"/>
-<path d="M598.91 358h8.32" stroke="#fff0c6" stroke-width="1"/>
+<g><title>Week 53 · 0 contributions</title>
+<path d="M598.91 367h8.32" stroke="#bda98b" stroke-width="2"/>
 </g>
 <path d="M20 372H618" stroke="#16121a" stroke-width="1.7"/>
 <text x="320" y="414" font-family="Arial,Helvetica,sans-serif" font-size="23" font-style="normal" font-weight="600" fill="#16121a" text-anchor="middle">Python 47%   ·   JavaScript 21%   ·   HTML 20%</text>
