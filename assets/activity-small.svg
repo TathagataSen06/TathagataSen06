@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="876" viewBox="0 0 640 438" role="img" aria-labelledby="title desc">
-<title id="title">604 contributions on 100 days · 21 Dec 2025 – 24 Dec 2026</title>
+<title id="title">604 contributions on 100 days · 21 Dec 2025 – 25 Dec 2026</title>
 <desc id="desc">0-day streak, 12-day best. Each bar is a week, oldest at left. Language shares are by bytes in public, non-fork repositories.</desc>
 <rect width="640" height="438" fill="#fff0c6"/>
 <rect width="640" height="49" fill="#16121a"/>
@@ -7,7 +7,7 @@
 <path fill="#ff9542" d="M35 17h9v15h-9Z"/>
 <path fill="#ffc059" d="M49 17h9v15h-9Z"/>
 <text x="74" y="34" font-family="Arial,Helvetica,sans-serif" font-size="27" font-style="normal" font-weight="700" fill="#fff0c6" text-anchor="start">GITHUB</text>
-<text x="617" y="33" font-family="Arial,Helvetica,sans-serif" font-size="21" font-style="normal" font-weight="600" fill="#fff0c6" text-anchor="end">21 DEC 2025 – 24 DEC 2026</text>
+<text x="617" y="33" font-family="Arial,Helvetica,sans-serif" font-size="21" font-style="normal" font-weight="600" fill="#fff0c6" text-anchor="end">21 DEC 2025 – 25 DEC 2026</text>
 <path fill="#da321e" d="M100 67h25v8h-25ZM92 75h9v8h-9ZM92 83h9v8h-9ZM92 91h33v8h-33ZM92 99h9v8h-9ZM124 99h9v8h-9ZM92 107h9v8h-9ZM124 107h9v8h-9ZM100 115h25v8h-25ZM148 67h25v8h-25ZM140 75h9v8h-9ZM172 75h9v8h-9ZM140 83h9v8h-9ZM164 83h17v8h-17ZM140 91h9v8h-9ZM156 91h9v8h-9ZM172 91h9v8h-9ZM140 99h17v8h-17ZM172 99h9v8h-9ZM140 107h9v8h-9ZM172 107h9v8h-9ZM148 115h25v8h-25ZM212 67h9v8h-9ZM204 75h17v8h-17ZM196 83h9v8h-9ZM212 83h9v8h-9ZM188 91h9v8h-9ZM212 91h9v8h-9ZM188 99h41v8h-41ZM212 107h9v8h-9ZM212 115h9v8h-9Z"/>
 <text x="160" y="153" font-family="Arial,Helvetica,sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#16121a" text-anchor="middle">CONTRIBUTIONS</text>
 <path d="M320 69v80" stroke="#e8b273" stroke-width="3" stroke-dasharray="4 5"/>
